@@ -1,0 +1,6 @@
+# Requirements file for PEM Electrolyser Digital Twin
+# This digital twin uses only standard scientific Python libraries
+# No proprietary or specialized packages required
+
+numpy>=1.20.0
+scipy>=1.7.0
